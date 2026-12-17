@@ -1,0 +1,2 @@
+# Partial package optimization can relocate a Kotlin stdlib subclass without its package-private superclass.
+-dontrepackage

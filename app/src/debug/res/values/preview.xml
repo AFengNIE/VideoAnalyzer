@@ -1,0 +1,4 @@
+<resources>
+    <bool name="preview_enabled">true</bool>
+    <bool name="audio_enabled">true</bool>
+</resources>

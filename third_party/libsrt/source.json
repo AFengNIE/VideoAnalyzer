@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/Haivision/srt",
+  "release": "https://github.com/Haivision/srt/releases/tag/v1.5.7",
+  "tag": "v1.5.7",
+  "commit": "899348d8318eb9a3c5a5b6ec43c4a1114288773a",
+  "archive": "srt-v1.5.7.zip",
+  "archiveUrl": "https://codeload.github.com/Haivision/srt/zip/899348d8318eb9a3c5a5b6ec43c4a1114288773a",
+  "sha256": "6d6f28309cc92e49e316505a3d3d9c9df9292871c31148125f350b8a303123ee",
+  "license": "MPL-2.0"
+}
